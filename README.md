@@ -12,7 +12,7 @@ A personal research, learning and momentum tracker built for pursuing graduate s
 
 ## Tech
 
-A single self-contained HTML file — no build step, no backend, no dependencies beyond web fonts. All progress is stored locally in the browser; nothing is sent to a server.
+A single self-contained HTML file - no build step, no backend, no dependencies beyond web fonts. All progress is stored locally in the browser; nothing is sent to a server.
 
 ## Note on the AI features
 
