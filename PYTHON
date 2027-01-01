@@ -1,0 +1,9 @@
+# Python Practice
+A collection of Python learning exercises
+and environmental data analysis practice.
+## Topics
+- Python libraries
+- NumPy and Pandas
+- xarray and NetCDF
+- Climate data exploration
+- Data visualisation
